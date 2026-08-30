@@ -1,0 +1,21 @@
+{
+  "name": "PlaywrightE2E_WorkFlow",
+  "version": "1.0.0",
+  "description": "TypeScript + Playwright E2E automation framework (POM) for https://www.saucedemo.com",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "test:login": "playwright test tests/login.spec.ts",
+    "test:e2e": "playwright test tests/e2e-purchase-flow.spec.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.4"
+  }
+}
